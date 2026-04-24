@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashish Chavan </title>
+    <meta name="description"
+        content="Portfolio of Ashish Chavan, a 2nd-year IT student specializing in Full Stack Development and AI.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-content">
+            <div class="logo">AC<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-btn"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <div class="hero-content reveal">
+                <span class="greeting">Hi, I'm</span>
+                <h1 class="name">Ashish Chavan</h1>
+                <h2 class="title">Full Stack Developer <span>|</span> AI Enthusiast</h2>
+                <p class="hero-desc">
+                    Engineering efficient digital solutions at the intersection of robust backend logic and intuitive
+                    user experiences.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Let's Connect</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>About Me</h2>
+                <div class="line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        I am a 2nd-year IT student focused on building scalable web applications and exploring the
+                        potential of Machine Learning. My approach is rooted in practical learning—I believe in
+                        understanding the "why" behind the code.
+                    </p>
+                    <p>
+                        Whether it's optimizing data structures for performance or training models for real-world
+                        impact, I aim to create software that solves actual problems with precision and clarity.
+                    </p>
+                </div>
+                <div class="about-stats reveal">
+                    <div class="stat-card">
+                        <h3>2nd Year</h3>
+                        <p>IT Student</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>DSA</h3>
+                        <p>Problem Solving</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Technical Toolkit</h2>
+                <div class="line"></div>
+            </div>
+            <div class="skills-container reveal">
+                <div class="skill-category reveal">
+                    <h3>Languages & Logic</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Java</span>
+                        <span class="tag">C++</span>
+                        <span class="tag">DSA</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3>Web Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">Express</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3>Artificial Intelligence</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">OpenCV</span>
+                        <span class="tag">MediaPipe</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Featured Projects</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <img src="stancetrack_preview.png" alt="StanceTrack Preview">
+                    </div>
+                    <div class="project-info">
+                        <h3>StanceTrack</h3>
+                        <p class="project-problem"><strong>Problem:</strong> Poor posture during long hours of computer
+                            use leads to chronic health issues.</p>
+                        <p class="project-solution"><strong>Solution:</strong> A real-time posture detection system that
+                            alerts users when they slouch.</p>
+                        <div class="project-tech">
+                            <span>Web Application</span>
+                            <span>OpenCV</span>
+                            <span>MediaPipe</span>
+                            <span>Python</span>
+                        </div>
+                        <p class="project-impact"><strong>Impact:</strong> Achieved high accuracy in pose estimation,
+                            helping users maintain ergonomic workspace habits.</p>
+                        <a href="#" class="project-link">GitHub <i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <img src="mealconnect_preview.png" alt="MealConnect Preview">
+                    </div>
+                    <div class="project-info">
+                        <h3>MealConnect</h3>
+                        <p class="project-problem"><strong>Problem:</strong> Massive food wastage in restaurants while
+                            many face food insecurity.</p>
+                        <p class="project-solution"><strong>Solution:</strong> A platform connecting food donors with
+                            NGOs for efficient redistribution.</p>
+                        <div class="project-tech">
+                            <span>Web Portal</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <p class="project-impact"><strong>Impact:</strong> Streamlined the logistics of food donation,
+                            reducing local food waste by bridging the supply-demand gap.</p>
+                        <a href="#" class="project-link">GitHub <i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-card reveal">
+                <h2>Let's Build Something Great</h2>
+                <p>I'm currently looking for opportunities to contribute to innovative projects.</p>
+                <div class="contact-links">
+                    <a href="mailto:chavanashish551@gmail.com" class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>chavanashish551@gmail.com</span>
+                    </a>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Ashish Chavan. Built with precision.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
